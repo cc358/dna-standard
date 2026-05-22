@@ -1,0 +1,18 @@
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Secrets — never commit
+.env
+.env.local
+*.key
+keystore/
+
+# Tool logs (the readable report is kept; raw stderr is not)
+docs/slither-stderr.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
